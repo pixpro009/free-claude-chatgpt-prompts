@@ -16,6 +16,7 @@ I am Manish Thakur, a product designer with 10+ years of experience. I run [Pixe
 - [Practise spoken English](#practise-spoken-english)
 - [Learn a new skill](#learn-a-new-skill)
 - [Get a refund](#get-a-refund)
+- [Articles](#articles)
 - [All free kits](#all-free-kits)
 
 ## Get a better answer to anything
@@ -185,6 +186,11 @@ More prompts: [Refund Complaint Prompts: Get Your Money Back in India](https://p
 - Remove phone numbers, addresses, ID numbers, passwords and bank details first.
 - Check facts, figures and dates yourself. AI can be wrong and still sound sure.
 - For health, legal or money matters, use the answer to prepare your questions, then ask a qualified person.
+
+## Articles
+
+- [5 ChatGPT prompts for studying that make AI test you](https://pixels-to-product.blogspot.com/2026/12/5-chatgpt-prompts-for-studying-that.html)
+- [How to make Word, Excel and PPT files with Claude AI](https://pixels-to-product.blogspot.com/2026/12/how-to-make-word-excel-and-ppt-files.html)
 
 ## All free kits
 
