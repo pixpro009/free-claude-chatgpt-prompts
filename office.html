@@ -1,0 +1,68 @@
+<p><em>Get a finished file you can download, not text you have to copy and paste. Prompts included.</em></p>
+<div class="separator" style="clear:both;text-align:center;margin:20px 0"><img alt="Make Word, Excel and PowerPoint files with Claude AI: Word, Excel and PowerPoint icons with the words let AI make your files" border="0" src="https://raw.githubusercontent.com/aartist1028/free-claude-chatgpt-prompts/main/pictures/office/1_cover.jpg" width="2000" height="1125" style="width:100%;max-width:100%;height:auto" /></div>
+<p style="text-align:center"><i>Picture made with the help of AI tools.</i></p>
+<p>A common way of using AI at work goes like this. You ask for a report. A good answer appears in the chat. You copy it into Word, and the headings lose their style, the table breaks, and you spend the next twenty minutes repairing the format.</p>
+<p>Claude AI can skip that part. It can make the Word, Excel, PowerPoint or PDF file itself, and you download it. I wrote this article with the help of an AI writing assistant, and the prompts are based on my own free kit.</p>
+<p>This was the topic of the first episode of my series, Learn Claude with Manish. I still think it is the right place to begin, because it changes what you ask for. You stop asking for text and start asking for the document.</p>
+<h2>What is a Claude skill?</h2>
+<p>A skill is a set of instructions that Claude reads when a job needs it. Claude comes with skills for Word, PowerPoint, Excel and PDF. You do not have to call them by name. Ask for a PowerPoint file, and Claude uses the PowerPoint skill by itself.</p>
+<p>According to <a href="https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude">Anthropic's help page</a>, this works on every plan, including the free one, and on the web, desktop and mobile.</p>
+<h2>Turn on file creation in Claude</h2>
+<div class="separator" style="clear:both;text-align:center;margin:20px 0"><img alt="Claude settings: Capabilities, with code execution and file creation turned on" border="0" src="https://raw.githubusercontent.com/aartist1028/free-claude-chatgpt-prompts/main/pictures/office/2_turn-on-file-creation.jpg" width="2000" height="1125" style="width:100%;max-width:100%;height:auto" loading="lazy" /></div>
+<ol>
+<li>Open claude.ai and sign in.</li>
+<li>Go to Settings, then Capabilities.</li>
+<li>See that "Code execution and file creation" is on. In the newer layout it is called "Create and edit files".</li>
+</ol>
+<p>On personal plans it is usually on already. If you use Claude through your company, your admin controls this setting.</p>
+<p>The menus have changed since I recorded the episode, and they may change again. If yours looks different, look for the words "file creation".</p>
+<h2>Make a Word file from meeting notes</h2>
+<div class="separator" style="clear:both;text-align:center;margin:20px 0"><img alt="Rough meeting notes turned into a Word report with a task table" border="0" src="https://raw.githubusercontent.com/aartist1028/free-claude-chatgpt-prompts/main/pictures/office/3_notes-to-word-report.jpg" width="2000" height="1125" style="width:100%;max-width:100%;height:auto" loading="lazy" /></div>
+<p>Paste your meeting notes and write:</p>
+<blockquote style="border-left:5px solid #A8F21D;background:#F4FAE6;margin:20px 0;padding:14px 18px">
+<p>Turn these meeting notes into a proper report: title, key decisions and an action items table. Give me a Word file.</p>
+</blockquote>
+<p>The last sentence does the work. Name the file type. If you leave it out, you may get the report as text in the chat.</p>
+<h2>Make a PowerPoint presentation</h2>
+<blockquote style="border-left:5px solid #A8F21D;background:#F4FAE6;margin:20px 0;padding:14px 18px">
+<p>Topic: AI in Education. Make a 6 slide deck with 3 points and 1 chart idea on every slide.</p>
+</blockquote>
+<p>Treat this as a draft. As a designer I would never present the first version, and I would not ask you to either. What you get is a structure you can argue with, which is much better than an empty first slide.</p>
+<h2>Make an Excel sheet with formulas</h2>
+<div class="separator" style="clear:both;text-align:center;margin:20px 0"><img alt="Excel sheet of monthly expenses with a SUM formula in the total cell" border="0" src="https://raw.githubusercontent.com/aartist1028/free-claude-chatgpt-prompts/main/pictures/office/4_excel-formula-check.jpg" width="2000" height="1125" style="width:100%;max-width:100%;height:auto" loading="lazy" /></div>
+<blockquote style="border-left:5px solid #A8F21D;background:#F4FAE6;margin:20px 0;padding:14px 18px">
+<p>Make a sheet of my monthly expenses: category, amount, a total formula and a bar chart.</p>
+</blockquote>
+<p>Open the file and click on the total. You should see a formula there, not a typed number. If it is a typed number, tell Claude to replace it with a formula. Then change one amount and see that the total changes too.</p>
+<h2>Summarise a long PDF</h2>
+<blockquote style="border-left:5px solid #A8F21D;background:#F4FAE6;margin:20px 0;padding:14px 18px">
+<p>Summarise this 40 page PDF in 5 points, and put the important numbers in a table with the page number for each.</p>
+</blockquote>
+<p>Ask for the page numbers every time. They let you check the important lines in a minute, without reading all 40 pages again.</p>
+<h2>Make your own Claude skill</h2>
+<div class="separator" style="clear:both;text-align:center;margin:20px 0"><img alt="Example SKILL.md file for a company report format" border="0" src="https://raw.githubusercontent.com/aartist1028/free-claude-chatgpt-prompts/main/pictures/office/5_skill-md-template.jpg" width="2000" height="1125" style="width:100%;max-width:100%;height:auto" loading="lazy" /></div>
+<p>The built-in skills know what a Word file is. They do not know how your team likes its reports. For that, you write a small skill of your own.</p>
+<p>It is a text file named SKILL.md, and it can be this short:</p>
+<pre style="background:#f3f3f3;padding:16px;white-space:pre-wrap"><code>---
+name: my-report-style
+description: Turn meeting notes into my company report format
+---
+1. Title and date
+2. Key decisions, as bullets
+3. Action items table: Task | Owner | Due
+</code></pre>
+<p>You do not have to write it by hand. Describe your format and ask:</p>
+<blockquote style="border-left:5px solid #A8F21D;background:#F4FAE6;margin:20px 0;padding:14px 18px">
+<p>I want to make a skill: turn my meeting notes into a report in my company format, with a title, decisions and an action items table. Write the SKILL.md file for me.</p>
+</blockquote>
+<p>Then test it on two different sets of notes. The first test shows that it works. The second shows whether it works only for the first one.</p>
+<h2>Before you use this at work</h2>
+<p>Read the document before you send it. Claude can misread a note or give a task to the wrong person, and a neat table makes that mistake harder to notice.</p>
+<p>Check your company's rules before you upload its files. Take out client names, salaries and personal details if they are not needed.</p>
+<p>Install skills only from people you trust. A skill is a set of instructions that Claude will follow, so open it and read it first.</p>
+<h2>Start with one document</h2>
+<p>Think of the one document you make every week, always in the same format. Make that one with Claude this week, and keep a note of what you had to correct. Those corrections are the first draft of your own skill.</p>
+<div class="separator" style="clear:both;text-align:center;margin:20px 0"><img alt="Free Claude skills kit PDF with setup steps and prompts" border="0" src="https://raw.githubusercontent.com/aartist1028/free-claude-chatgpt-prompts/main/pictures/office/6_free-kit.jpg" width="2000" height="1125" style="width:100%;max-width:100%;height:auto" loading="lazy" /></div>
+<p>The setup steps, the prompts for all four file types and the SKILL.md template are in a free PDF: <a href="https://pixels-to-product.vercel.app/kit/lcm-01">Claude skills kit</a>. The site asks for your name and email, and then the download starts.</p>
+<p>Which document takes most of your week? Tell me in the comments. I may make the next kit on it.</p>
+<p><em>Manish Thakur is a product designer with 10+ years of experience. He runs <a href="https://pixels-to-product.vercel.app/">Pixels to Product</a>, where he teaches people to use AI one small task at a time.</em></p>
