@@ -191,6 +191,10 @@ More prompts: [Refund Complaint Prompts: Get Your Money Back in India](https://p
 
 - [5 ChatGPT prompts for studying that make AI test you](https://pixels-to-product.blogspot.com/2026/12/5-chatgpt-prompts-for-studying-that.html)
 - [How to make Word, Excel and PPT files with Claude AI](https://pixels-to-product.blogspot.com/2026/12/how-to-make-word-excel-and-ppt-files.html)
+- [ChatGPT vs Claude vs Gemini vs Grok: which AI for which job](https://pixels-to-product.blogspot.com/2026/12/chatgpt-vs-claude-vs-gemini-vs-grok.html)
+- [What is an AI agent? What to give it and what to keep](https://pixels-to-product.blogspot.com/2026/12/what-is-ai-agent-what-to-give-it-and.html)
+- [What not to share with ChatGPT, Claude or Gemini](https://pixels-to-product.blogspot.com/2026/12/what-not-to-share-with-chatgpt-claude.html)
+- [How to let your family know you reached home safely](https://pixels-to-product.blogspot.com/2026/12/how-to-let-your-family-know-you-reached.html)
 
 ## All free kits
 
