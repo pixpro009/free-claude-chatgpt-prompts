@@ -195,6 +195,9 @@ More prompts: [Refund Complaint Prompts: Get Your Money Back in India](https://p
 - [What is an AI agent? What to give it and what to keep](https://pixels-to-product.blogspot.com/2026/12/what-is-ai-agent-what-to-give-it-and.html)
 - [What not to share with ChatGPT, Claude or Gemini](https://pixels-to-product.blogspot.com/2026/12/what-not-to-share-with-chatgpt-claude.html)
 - [How to let your family know you reached home safely](https://pixels-to-product.blogspot.com/2026/12/how-to-let-your-family-know-you-reached.html)
+- [How to Learn AI for Free: A 7 Day Plan for Beginners](https://pixels-to-product.blogspot.com/2026/12/how-to-learn-ai-for-free-7-day-plan-for.html)
+- [How a Safety App Works When Your Phone Is Dead](https://pixels-to-product.blogspot.com/2026/12/how-safety-app-works-when-your-phone-is.html)
+- [Family Member Not Answering the Phone at Night? Do This](https://pixels-to-product.blogspot.com/2026/12/family-member-not-answering-phone-at.html)
 
 ## All free kits
 
