@@ -198,6 +198,9 @@ More prompts: [Refund Complaint Prompts: Get Your Money Back in India](https://p
 - [How to Learn AI for Free: A 7 Day Plan for Beginners](https://pixels-to-product.blogspot.com/2026/12/how-to-learn-ai-for-free-7-day-plan-for.html)
 - [How a Safety App Works When Your Phone Is Dead](https://pixels-to-product.blogspot.com/2026/12/how-safety-app-works-when-your-phone-is.html)
 - [Family Member Not Answering the Phone at Night? Do This](https://pixels-to-product.blogspot.com/2026/12/family-member-not-answering-phone-at.html)
+- [ChatGPT Prompts for Resume and Interview: A Fresher's Guide](https://pixels-to-product.blogspot.com/2026/12/chatgpt-prompts-for-resume-and.html)
+- [Why ChatGPT Gives Bad Answers, and 7 Lines That Fix Them](https://pixels-to-product.blogspot.com/2026/12/why-chatgpt-gives-bad-answers-and-7.html)
+- [What Are Claude Skills? A Simple Guide for Beginners](https://pixels-to-product.blogspot.com/2026/12/what-are-claude-skills-simple-guide-for.html)
 
 ## All free kits
 
