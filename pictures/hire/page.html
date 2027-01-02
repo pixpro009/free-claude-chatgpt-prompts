@@ -51,7 +51,7 @@ section{padding:clamp(80px,10vw,152px) 0 0}
 .job{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,88px);align-items:center;margin-top:clamp(56px,7vw,104px)}
 .pic{border-radius:28px;overflow:hidden;aspect-ratio:1200/760;position:relative}
 .pic.ay{aspect-ratio:1200/630}.pic.ay img{width:100%}
-.pic.ry{background:#0A0A0A}.pic.ry img{position:absolute;top:10%;width:36%;border-radius:24px}.pic.ry img:first-child{left:11%}.pic.ry img:last-child{right:11%;top:24%}
+.pic.ry{background:#0A0A0A}.pic.ry img{width:100%;height:100%;object-fit:cover}
 .pic.pp{background:var(--lime)}.pic.pp img{position:absolute;width:27%;border-radius:14px;top:15%}.pic.pp img:nth-child(1){left:6.5%;top:22%}.pic.pp img:nth-child(2){left:36.5%;top:9%}.pic.pp img:nth-child(3){right:6.5%;top:22%}
 .what{margin-top:12px;max-width:26em}
 .did{margin:28px 0 20px}.did div{display:grid;grid-template-columns:44px 1fr;grid-template-rows:auto 1fr;gap:2px 16px;padding:18px 0;border-top:1px solid var(--line)}
@@ -101,7 +101,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:16px}footer .wr
  .paths{grid-area:3/1/4/3;width:100%;margin-top:18px}
 }
 @media (max-width:600px){
- body{font-size:17px}.more,.two{grid-template-columns:1fr}.two{gap:0}.pic{border-radius:20px}.pic.ry img{border-radius:14px}
+ body{font-size:17px}.more,.two{grid-template-columns:1fr}.two{gap:0}.pic{border-radius:20px}
  .team dl div{grid-template-columns:7em 1fr}form .btn{width:100%}header .wrap{height:64px;gap:10px}header .btn{padding:8px 16px;font-size:16px}.can h3{font-size:25px}.can li{column-gap:14px}
 }
 @media (max-height:760px) and (min-width:761px){.rise{width:118%;bottom:10%}}
@@ -132,7 +132,7 @@ footer{border-top:1px solid var(--line);padding:32px 0;font-size:16px}footer .wr
   <p class="lead">I work with Claude every day and I do not hide it. Here is what came from me, and what came from the AI.</p>
 
   <article class="job">
-    <div class="pic ry"><img src="/img/hire/ry1.webp" alt="ReachedYet home screen with safety checks and an SOS button" loading="lazy"><img src="/img/hire/ry2.webp" alt="ReachedYet warning that a pasted bank message looks risky" loading="lazy"></div>
+    <div class="pic ry"><img src="/img/hire/ry-home.webp" width="1600" height="1013" alt="A lit window at night. A message asks Reached yet?, and ReachedYet answers: Priya has reached, near Home." loading="lazy"></div>
     <div><h3>ReachedYet</h3><p class="what">A safety app that tells your family when you do not reach home.</p>
       <dl class="did"><div><dt><img src="/img/hire/dp.jpg" alt=""><b>Manish</b></dt><dd>The problem, the idea, how each screen should behave, and a first test with 20 people.</dd></div>
       <div><dt><span class="cl"><svg aria-hidden="true"><use href="#i-claude"/></svg></span><b>Claude</b></dt><dd>The code, the first version of each screen, and the checks before each release.</dd></div></dl>
